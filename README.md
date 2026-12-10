@@ -20,7 +20,7 @@ Riot skins, chromas and custom looks for League of Legends, ready from champion 
 | **Pick your look** | Browse Riot skins, chromas, and multi-form looks (including Revenant Reign Viego class forms, DJ Sona Ultimate Remix bands, and Legend Ahri forms), search by name, or roll a random pick in the champion-select drawer. |
 | **Go custom** | Use the curated working custom catalogue, browse Divine Skins, add your own `.fantome` / `.modpkg` packages, and keep optional custom mods enabled across matches with a live preparation timeline. |
 | **Bring your friends** | Create a party or browse **Find Party**, which refreshes whenever you open it and while it stays open. Coordinate supported picks, see preparation status, and use Stealth to hide your selections. If the host leaves, a remaining member takes over. |
-| **Keep a guide nearby** | Press **F1** by default for the bundled ARAM Mayhem guide or themed MetaSRC builds in Arena, ARAM and Ranked. Builds already viewed on a MetaSRC page reopen quickly. |
+| **Keep a guide nearby** | Press **F1** by default for the bundled **ARAM: Mayhem** guide or themed **MetaSRC** builds in **Arena**, **ARAM**, and **Ranked**, or open any champion guide anytime from the compass button. Guides preload automatically in the background during game loading, switch build tabs cleanly from memory, warm artwork without reloading on typing, and fall back to League's live client data if needed. |
 | **Make it yours** | Personalize Umbra with built-in backgrounds or your own images and a custom asset colour with a live preview and eyedropper. Each background remembers its colour. |
 | **Stay ready** | App updates wait for League and skin work to be idle. Separate database checks refresh custom content; Send logs gives you a four-character support code. |
 
@@ -51,7 +51,7 @@ Riot skins, chromas and custom looks for League of Legends, ready from champion 
 
 Umbra itself runs with your normal Windows permissions. To update, use **Settings → Check for updates**, or install the latest full setup. Your settings and skin library are preserved.
 
-Open **Themes** in the top-left toolbar to change your background, asset colour or interface design. **Settings** also lets you change the guide shortcut, remember your last skin per champion and launch quietly in the tray.
+Open **Themes** in the top-left toolbar to change your background, asset colour or interface design. **Settings** also lets you toggle or customize the guide shortcut, remember your last skin per champion, launch quietly in the tray, and opt into the **Beta — Augment Overlay** for **ARAM: Mayhem** and **Arena** (borderless/windowed native overlay or fullscreen Game Bar companion, disabled by default).
 
 <details>
 <summary><strong>A few things worth knowing</strong></summary>
