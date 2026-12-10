@@ -17,8 +17,8 @@ Riot skins, chromas and custom looks for League of Legends, ready from champion 
 
 | What you want | What Umbra brings |
 | :--- | :--- |
-| **Pick your look** | Browse Riot skins and chromas, search by name, or roll a random pick in the champion-select drawer. |
-| **Go custom** | Use the custom catalogue, browse Divine Skins, add your own `.fantome` / `.modpkg` packages, and keep optional custom mods enabled across matches. |
+| **Pick your look** | Browse Riot skins, chromas, and multi-form looks (including Revenant Reign Viego class forms, DJ Sona Ultimate Remix bands, and Legend Ahri forms), search by name, or roll a random pick in the champion-select drawer. |
+| **Go custom** | Use the curated working custom catalogue, browse Divine Skins, add your own `.fantome` / `.modpkg` packages, and keep optional custom mods enabled across matches with a live preparation timeline. |
 | **Bring your friends** | Create a party or browse **Find Party**, which refreshes whenever you open it and while it stays open. Coordinate supported picks, see preparation status, and use Stealth to hide your selections. If the host leaves, a remaining member takes over. |
 | **Keep a guide nearby** | Press **F1** by default for the bundled ARAM Mayhem guide or themed MetaSRC builds in Arena, ARAM and Ranked. Builds already viewed on a MetaSRC page reopen quickly. |
 | **Make it yours** | Personalize Umbra with built-in backgrounds or your own images and a custom asset colour with a live preview and eyedropper. Each background remembers its colour. |
@@ -46,7 +46,7 @@ Riot skins, chromas and custom looks for League of Legends, ready from champion 
 ## Start in three steps
 
 1. **[Download Umbra for Windows](https://github.com/frilo369/Umbra/releases/latest/download/Umbra-Setup.exe).** This always downloads the latest full setup, including for a first installation. [See what's new and checksums](https://github.com/frilo369/Umbra/releases/latest).
-2. **Run setup.** You'll need 64-bit Windows 10/11, League of Legends, and internet for any missing prerequisites. Setup installs WebView2 and LTK Manager when needed; LTK may ask for administrator permission and licence acceptance.
+2. **Run setup.** You'll need 64-bit Windows 10/11, League of Legends, and internet for any missing prerequisites. Setup installs WebView2 when needed. Umbra applies skins directly to League's archives as your match starts and restores them cleanly afterward — no separate manager or overlay process is required.
 3. **Open Umbra before you queue.** In champion select, open the skin drawer and double-click a skin to enable it. For Party, one person chooses **Create Party**; friends use **Find Party** and search for the host's name.
 
 Umbra itself runs with your normal Windows permissions. To update, use **Settings → Check for updates**, or install the latest full setup. Your settings and skin library are preserved.
@@ -66,7 +66,7 @@ Open **Local Skins** from Custom Mods, then put your `.fantome` or `.modpkg` fil
 Current releases are unsigned, so Windows or antivirus software may warn. Download only from this repository's Releases and compare the supplied SHA-256 checksums. A checksum is not a publisher signature or a guarantee of safety; report detections rather than disabling protection.
 
 **Need help?**  
-Choose **Settings → Send logs**, optionally add what happened, then give the four-character report code to the person helping you. This uploads a redacted Umbra and LTK Manager log report only when you click; reports are kept for 90 days. [Open an issue](https://github.com/frilo369/Umbra/issues) with your Umbra version and what happened.
+Choose **Settings → Send logs**, optionally add what happened, then give the four-character report code to the person helping you. This uploads a redacted Umbra log report only when you click; reports are kept for 90 days. [Open an issue](https://github.com/frilo369/Umbra/issues) with your Umbra version and what happened.
 
 </details>
 
