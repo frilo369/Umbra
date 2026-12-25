@@ -13,7 +13,11 @@ Riot skins, chromas and custom looks for League of Legends, ready from champion 
 
 <p align="center"><img src="docs/images/lobby.webp" alt="Umbra lobby with ornate silver frames, ruby accents, profile, Create Party and Find Party" width="100%"></p>
 
-## A new look, a familiar game
+## [What changed in 8.7](https://github.com/frilo369/Umbra/releases/tag/v8.7)
+
+Local Skins now recognizes ZIP files that contain WAD files. When you combine layers in a Fantome or modpkg package, higher layers replace matching assets and leave the rest of the base skin intact.
+
+## Explore Umbra
 
 | What you want | What Umbra brings |
 | :--- | :--- |
